@@ -1,0 +1,1 @@
+# -Siemens-S7-1200-ile-HMI-Kontrollu-Yildiz-Ucgen-Motor-Yol-Verme-
